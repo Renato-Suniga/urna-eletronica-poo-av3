@@ -1,0 +1,67 @@
+====================================================================
+  URNA ELETRONICA PERSONALIZADA - JAVA SWING (4 PREFEITOS / 8 VEREADORES)
+====================================================================
+
+PARTIDOS E CANDIDATOS CADASTRADOS (TODOS COM FOTO ANEXADA):
+1) Partido Basquetudo (PBT - 11)
+   - Prefeito:   11    -> Bruno Abraão         [Foto: 11.jpeg]
+   - Vereadores: 11001 -> Lebron James         [Foto: 11001.jpeg]
+                 11002 -> Michael Jordan       [Foto: 11002.jpeg]
+
+2) Libertadores do Verdão (LV - 26)
+   - Prefeito:   26    -> Renato Suniga        [Foto: 26.jpeg]
+   - Vereadores: 26126 -> Carlos Miguel        [Foto: 26126.jpeg]
+                 26191 -> Ramón Sosa           [Foto: 26191.jpeg]
+
+3) Partido dos Rápidos e Calmos (PRC - 29)
+   - Prefeito:   29    -> José Ricardo         [Foto: 29.jpeg]
+   - Vereadores: 29347 -> Gabriel Bortoleto    [Foto: 29347.jpeg]
+                 29387 -> Ayrton Senna         [Foto: 29387.jpeg]
+
+4) Partido dos Estudiosos (PE - 35)
+   - Prefeito:   35    -> Gabriel Victor       [Foto: 35.jpeg]
+   - Vereadores: 35001 -> Nikolas Tesla        [Foto: 35001.jpg]
+                 35003 -> Albert Einstein      [Foto: 35003.jpg]
+
+BANCO DE DADOS (FIREBASE FIRESTORE):
+- Os candidatos, partidos e votos ficam armazenados no Firebase Firestore:
+    partidos/{legenda}               -> sigla e nome do partido
+    candidatos/{CARGO_numero}        -> dados do candidato e contagem de votos
+    apuracao/{VEREADOR|PREFEITO}     -> votos brancos e nulos por cargo
+- Para executar, e necessario o arquivo de chave da conta de servico:
+    1) Console do Firebase > Configuracoes do projeto > Contas de servico
+    2) Clique em "Gerar nova chave privada" e salve o arquivo baixado como
+       'firebase-chave.json' na MESMA PASTA de onde o programa sera executado
+       (raiz do projeto, ou ao lado do .jar / .exe).
+- ATENCAO: o arquivo firebase-chave.json e uma credencial secreta. Ele esta no
+  .gitignore e NAO deve ser enviado ao GitHub.
+- A interface UrnaRepositorio permite trocar a persistencia sem alterar o resto
+  do sistema: MemoriaUrnaRepositorio (memoria) e FirestoreUrnaRepositorio (Firebase).
+
+COMO COMPILAR E EXECUTAR (MAVEN + JDK 17+):
+- Importe a pasta como projeto Maven na IDE (IntelliJ, Eclipse ou NetBeans)
+  e execute a classe AplicacaoUrnaEletronica, ou pelo terminal:
+      mvn clean package
+      java -jar target/UrnaEletronicaTSE.jar
+
+COMO TROCAR FOTOS DOS CANDIDATOS:
+- Todas as 12 fotos (4 prefeitos e 8 vereadores) ja estao salvas na pasta
+  'fotos-candidatos/' e embutidas em 'recursos/fotos-candidatos/'.
+- Caso queira substituir alguma foto no futuro, basta salvar o novo arquivo
+  na pasta 'fotos-candidatos/' com o numero do candidato (.jpg, .jpeg ou .png)
+  e abrir a urna novamente (nao precisa recompilar o Java).
+
+COMO GERAR O EXECUTAVEL COM UM CLIQUE (requer Maven e JDK 17+):
+1) No Windows (gera UrnaEletronicaTSE.exe com icone + UrnaEletronicaTSE.jar):
+   - De um duplo clique no arquivo: criar-executavel-windows.bat
+   - Ao finalizar, execute:
+       dist\UrnaEletronicaTSE\UrnaEletronicaTSE.exe
+     (ou de um duplo clique em dist\UrnaEletronicaTSE.jar)
+
+2) No Linux:
+   - Execute no terminal:
+       chmod +x criar-executavel-linux.sh
+       ./criar-executavel-linux.sh
+
+SENHA DO MESARIO (Iniciar e Encerrar Votacao): 99999
+====================================================================

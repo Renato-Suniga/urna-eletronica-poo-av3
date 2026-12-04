@@ -1,0 +1,23 @@
+====================================================================
+  PASTA DE FOTOS DOS CANDIDATOS - URNA ELETRONICA
+====================================================================
+
+TODAS AS 12 FOTOS JA ANEXADAS NESTA PASTA:
+  11.jpeg     ->  Prefeito 11 - Bruno Abraão (PBT)
+  26.jpeg     ->  Prefeito 26 - Renato Suniga (LV)
+  29.jpeg     ->  Prefeito 29 - José Ricardo (PRC)
+  35.jpeg     ->  Prefeito 35 - Gabriel Victor (PE)
+
+  11001.jpeg  ->  Vereador 11001 - Lebron James (PBT)
+  11002.jpeg  ->  Vereador 11002 - Michael Jordan (PBT)
+  26126.jpeg  ->  Vereador 26126 - Carlos Miguel (LV)
+  26191.jpeg  ->  Vereador 26191 - Ramón Sosa (LV)
+  29347.jpeg  ->  Vereador 29347 - Gabriel Bortoleto (PRC)
+  29387.jpeg  ->  Vereador 29387 - Ayrton Senna (PRC)
+  35001.jpg   ->  Vereador 35001 - Nikolas Tesla (PE)
+  35003.jpg   ->  Vereador 35003 - Albert Einstein (PE)
+
+DICA:
+- Voce NAO precisa recompilar o Java se trocar alguma foto na pasta
+  'fotos-candidatos/'! Basta fechar e abrir o programa novamente.
+====================================================================
